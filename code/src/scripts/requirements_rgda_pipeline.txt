@@ -1,0 +1,13 @@
+numpy>=1.26
+Pillow
+imageio
+imageio-ffmpeg>=0.5.1
+torch
+torchvision
+transformers>=4.45.2,<5
+diffusers
+accelerate
+sentencepiece
+safetensors
+ftfy
+einops

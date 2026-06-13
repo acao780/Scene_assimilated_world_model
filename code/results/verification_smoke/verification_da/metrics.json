@@ -1,0 +1,42 @@
+{
+  "config": {
+    "checkpoint": "outputs/verification_baseline/best_model.pt",
+    "data_root": "data",
+    "output_dir": "outputs/verification_da",
+    "split": "val",
+    "eval_sequences": 2,
+    "batch_size": 1,
+    "num_workers": 0,
+    "observation_kind": "full",
+    "observe_every": 2,
+    "mask_fraction": 0.25,
+    "downsample_size": 16,
+    "observation_noise": 0.02,
+    "ensemble_size": 4,
+    "latent_noise": 0.03,
+    "hidden_noise": 0.01,
+    "cell_noise": 0.01,
+    "seed": 42,
+    "device": "cpu"
+  },
+  "checkpoint": "outputs/verification_baseline/best_model.pt",
+  "openloop": {
+    "rmse": 0.39397916197776794,
+    "pcc": 0.16184040158987045
+  },
+  "da": {
+    "rmse": 0.3921832740306854,
+    "pcc": 0.16211003810167313,
+    "entropy": -5.094217526912689,
+    "relative_entropy": 111.12053971290588,
+    "mutual_information": 0.9827304929494858,
+    "innovation_norm": 0.39595396518707277,
+    "spread": 0.0083378856186755,
+    "observed_steps": 5.0
+  },
+  "comparison": {
+    "rmse_delta": -0.0017958879470825195,
+    "pcc_delta": 0.00026963651180267334,
+    "runtime_ratio": 2.6295231793950617
+  }
+}

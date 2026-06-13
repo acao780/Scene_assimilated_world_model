@@ -1,0 +1,278 @@
+[
+  {
+    "baseline_elapsed_seconds": 247.64949440956116,
+    "baseline_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_basketball_player_shooting/wan22_baseline/wan22_baseline.mp4",
+    "baseline_video_info": {
+      "format": {
+        "duration": "0.708333",
+        "size": "488882"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "24/1",
+          "duration": "0.708333",
+          "height": 704,
+          "nb_frames": "17",
+          "r_frame_rate": "24/1",
+          "width": 1248
+        }
+      ]
+    },
+    "frame_strip": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_basketball_player_shooting/comparison/wan22_vs_ours_frame_strip.png",
+    "ours_elapsed_seconds": 687.8492901325226,
+    "ours_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_basketball_player_shooting/ours_vap/ours_vap.mp4",
+    "ours_video_info": {
+      "format": {
+        "duration": "1.062500",
+        "size": "92200"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "16/1",
+          "duration": "1.062500",
+          "height": 480,
+          "nb_frames": "17",
+          "r_frame_rate": "16/1",
+          "width": 832
+        }
+      ]
+    },
+    "prompt": "a basketball player shooting",
+    "run_dir": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_basketball_player_shooting",
+    "side_by_side": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_basketball_player_shooting/comparison/wan22_left_ours_right_side_by_side.mp4"
+  },
+  {
+    "baseline_elapsed_seconds": 250.4739727973938,
+    "baseline_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_child_swinging_on_a_playground_swing/wan22_baseline/wan22_baseline.mp4",
+    "baseline_video_info": {
+      "format": {
+        "duration": "0.708333",
+        "size": "1299562"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "24/1",
+          "duration": "0.708333",
+          "height": 672,
+          "nb_frames": "17",
+          "r_frame_rate": "24/1",
+          "width": 1312
+        }
+      ]
+    },
+    "frame_strip": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_child_swinging_on_a_playground_swing/comparison/wan22_vs_ours_frame_strip.png",
+    "ours_elapsed_seconds": 775.9684972763062,
+    "ours_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_child_swinging_on_a_playground_swing/ours_vap/ours_vap.mp4",
+    "ours_video_info": {
+      "format": {
+        "duration": "1.062500",
+        "size": "186007"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "16/1",
+          "duration": "1.062500",
+          "height": 480,
+          "nb_frames": "17",
+          "r_frame_rate": "16/1",
+          "width": 832
+        }
+      ]
+    },
+    "prompt": "a child swinging on a playground swing",
+    "run_dir": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_child_swinging_on_a_playground_swing",
+    "side_by_side": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_child_swinging_on_a_playground_swing/comparison/wan22_left_ours_right_side_by_side.mp4"
+  },
+  {
+    "baseline_elapsed_seconds": 264.8639578819275,
+    "baseline_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_dog_fetching_a_ball/wan22_baseline/wan22_baseline.mp4",
+    "baseline_video_info": {
+      "format": {
+        "duration": "0.708333",
+        "size": "524822"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "24/1",
+          "duration": "0.708333",
+          "height": 672,
+          "nb_frames": "17",
+          "r_frame_rate": "24/1",
+          "width": 1312
+        }
+      ]
+    },
+    "frame_strip": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_dog_fetching_a_ball/comparison/wan22_vs_ours_frame_strip.png",
+    "ours_elapsed_seconds": 866.3883366584778,
+    "ours_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_dog_fetching_a_ball/ours_vap/ours_vap.mp4",
+    "ours_video_info": {
+      "format": {
+        "duration": "1.062500",
+        "size": "111349"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "16/1",
+          "duration": "1.062500",
+          "height": 480,
+          "nb_frames": "17",
+          "r_frame_rate": "16/1",
+          "width": 832
+        }
+      ]
+    },
+    "prompt": "a dog fetching a ball",
+    "run_dir": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_dog_fetching_a_ball",
+    "side_by_side": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_dog_fetching_a_ball/comparison/wan22_left_ours_right_side_by_side.mp4"
+  },
+  {
+    "baseline_elapsed_seconds": 212.3533639907837,
+    "baseline_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_horse_galloping_across_a_field/wan22_baseline/wan22_baseline.mp4",
+    "baseline_video_info": {
+      "format": {
+        "duration": "0.708333",
+        "size": "1551598"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "24/1",
+          "duration": "0.708333",
+          "height": 672,
+          "nb_frames": "17",
+          "r_frame_rate": "24/1",
+          "width": 1312
+        }
+      ]
+    },
+    "frame_strip": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_horse_galloping_across_a_field/comparison/wan22_vs_ours_frame_strip.png",
+    "ours_elapsed_seconds": 851.4307417869568,
+    "ours_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_horse_galloping_across_a_field/ours_vap/ours_vap.mp4",
+    "ours_video_info": {
+      "format": {
+        "duration": "1.062500",
+        "size": "153763"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "16/1",
+          "duration": "1.062500",
+          "height": 480,
+          "nb_frames": "17",
+          "r_frame_rate": "16/1",
+          "width": 832
+        }
+      ]
+    },
+    "prompt": "a horse galloping across a field",
+    "run_dir": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_horse_galloping_across_a_field",
+    "side_by_side": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_horse_galloping_across_a_field/comparison/wan22_left_ours_right_side_by_side.mp4"
+  },
+  {
+    "baseline_elapsed_seconds": 241.29174733161926,
+    "baseline_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_surfer_riding_a_small_wave/wan22_baseline/wan22_baseline.mp4",
+    "baseline_video_info": {
+      "format": {
+        "duration": "0.708333",
+        "size": "1071575"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "24/1",
+          "duration": "0.708333",
+          "height": 672,
+          "nb_frames": "17",
+          "r_frame_rate": "24/1",
+          "width": 1312
+        }
+      ]
+    },
+    "frame_strip": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_surfer_riding_a_small_wave/comparison/wan22_vs_ours_frame_strip.png",
+    "ours_elapsed_seconds": 837.4015927314758,
+    "ours_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_surfer_riding_a_small_wave/ours_vap/ours_vap.mp4",
+    "ours_video_info": {
+      "format": {
+        "duration": "1.062500",
+        "size": "146891"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "16/1",
+          "duration": "1.062500",
+          "height": 480,
+          "nb_frames": "17",
+          "r_frame_rate": "16/1",
+          "width": 832
+        }
+      ]
+    },
+    "prompt": "a surfer riding a small wave",
+    "run_dir": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_surfer_riding_a_small_wave",
+    "side_by_side": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_a_surfer_riding_a_small_wave/comparison/wan22_left_ours_right_side_by_side.mp4"
+  },
+  {
+    "baseline_elapsed_seconds": 247.58562922477722,
+    "baseline_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_people_running_on_a_city_skywalk/wan22_baseline/wan22_baseline.mp4",
+    "baseline_video_info": {
+      "format": {
+        "duration": "0.708333",
+        "size": "1188523"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "24/1",
+          "duration": "0.708333",
+          "height": 672,
+          "nb_frames": "17",
+          "r_frame_rate": "24/1",
+          "width": 1312
+        }
+      ]
+    },
+    "frame_strip": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_people_running_on_a_city_skywalk/comparison/wan22_vs_ours_frame_strip.png",
+    "ours_elapsed_seconds": 839.8002185821533,
+    "ours_video": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_people_running_on_a_city_skywalk/ours_vap/ours_vap.mp4",
+    "ours_video_info": {
+      "format": {
+        "duration": "1.062500",
+        "size": "166468"
+      },
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "avg_frame_rate": "16/1",
+          "duration": "1.062500",
+          "height": 480,
+          "nb_frames": "17",
+          "r_frame_rate": "16/1",
+          "width": 832
+        }
+      ]
+    },
+    "prompt": "people running on a city skywalk",
+    "run_dir": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_people_running_on_a_city_skywalk",
+    "side_by_side": "outputs/qualitative_comparisons/rgda_qual6_20260502_v1_people_running_on_a_city_skywalk/comparison/wan22_left_ours_right_side_by_side.mp4"
+  }
+]

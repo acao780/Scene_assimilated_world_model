@@ -1,0 +1,42 @@
+{
+  "config": {
+    "checkpoint": "outputs/openloop_host_repair_v2_long/best_model.pt",
+    "data_root": "data",
+    "output_dir": "outputs/da_eval_openloop_host_repair_v2_ens100_v1",
+    "split": "val",
+    "eval_sequences": 128,
+    "batch_size": 1,
+    "num_workers": 8,
+    "observation_kind": "full",
+    "observe_every": 2,
+    "mask_fraction": 0.25,
+    "downsample_size": 16,
+    "observation_noise": 0.02,
+    "ensemble_size": 100,
+    "latent_noise": 0.03,
+    "hidden_noise": 0.01,
+    "cell_noise": 0.01,
+    "seed": 42,
+    "device": "cuda"
+  },
+  "checkpoint": "outputs/openloop_host_repair_v2_long/best_model.pt",
+  "openloop": {
+    "rmse": 0.14951480220770463,
+    "pcc": 0.7593419798649848
+  },
+  "da": {
+    "rmse": 0.11039513564901426,
+    "pcc": 0.8375298883765936,
+    "entropy": -4.386323270387948,
+    "relative_entropy": 105.91715935766697,
+    "mutual_information": 0.24769412184832618,
+    "innovation_norm": 0.1353005782060791,
+    "spread": 0.010200011410415754,
+    "observed_steps": 5.0
+  },
+  "comparison": {
+    "rmse_delta": -0.03911966655869037,
+    "pcc_delta": 0.07818790851160884,
+    "runtime_ratio": 11.965839415746562
+  }
+}

@@ -1,0 +1,15 @@
+accelerate
+huggingface_hub
+transformers>=4.45.2,<5
+peft>=0.13.0
+sentencepiece>=0.2.0
+numpy>=1.26.4
+Pillow
+imageio
+imageio-ffmpeg>=0.5.1
+requests
+safetensors
+ftfy
+einops
+scipy
+av

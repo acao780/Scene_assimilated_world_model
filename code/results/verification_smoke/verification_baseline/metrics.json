@@ -1,0 +1,68 @@
+{
+  "args": {
+    "data_root": "data",
+    "output_dir": "outputs/verification_baseline",
+    "model": "openloop",
+    "epochs": 1,
+    "batch_size": 2,
+    "train_sequences": 8,
+    "val_sequences": 4,
+    "seq_len": 20,
+    "context_frames": 10,
+    "pred_frames": 10,
+    "image_size": 64,
+    "num_digits": 2,
+    "latent_dim": 16,
+    "hidden_dim": 16,
+    "simvp_hid_s": 32,
+    "simvp_hid_t": 128,
+    "simvp_n_s": 4,
+    "simvp_n_t": 4,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "num_workers": 0,
+    "recon_weight": 0.1,
+    "future_recon_weight": 0.1,
+    "latent_weight": 0.5,
+    "foreground_weight": 6.0,
+    "pred_l1_weight": 1.0,
+    "pred_bce_weight": 0.4,
+    "pred_mse_weight": 0.2,
+    "teacher_force_start": 0.6,
+    "teacher_force_end": 0.1,
+    "grad_clip": 1.0,
+    "save_every_epoch": false,
+    "seed": 42,
+    "device": "cpu"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "loss": 10.039971828460693,
+        "pred_loss": 1.389618307352066,
+        "pred_l1": 0.5323727503418922,
+        "pred_bce": 1.9664462208747864,
+        "pred_mse": 0.3533351421356201,
+        "recon_loss": 0.9285840690135956,
+        "future_recon_loss": 0.938290536403656,
+        "latent_loss": 16.927332878112793,
+        "rmse": 0.4412042126059532,
+        "pcc": -0.05813366919755936,
+        "teacher_force_ratio": 0.0
+      },
+      "val": {
+        "loss": 7.743966341018677,
+        "pred_loss": 0.9764032661914825,
+        "pred_l1": 0.444917768239975,
+        "pred_bce": 1.1894611120224,
+        "pred_mse": 0.2785051167011261,
+        "recon_loss": 0.5779832005500793,
+        "future_recon_loss": 0.5775801837444305,
+        "latent_loss": 13.3040132522583,
+        "rmse": 0.39722177386283875,
+        "pcc": 0.1413928009569645
+      }
+    }
+  ]
+}
